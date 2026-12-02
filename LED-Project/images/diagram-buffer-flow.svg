@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" font-family="Segoe UI, Arial, sans-serif">
+<rect width="960" height="240" fill="#fff"/>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+<text x="20" y="32" font-size="20" font-weight="bold" fill="#222">What happens every 20 milliseconds (50 times a second)</text>
+<rect x="20" y="70" width="230" height="110" rx="10" fill="#fdecc8" stroke="#b8860b"/>
+<text x="135" y="100" font-size="16" font-weight="bold" text-anchor="middle">1. LEDPattern</text>
+<text x="135" y="124" font-size="13" text-anchor="middle">"what colors should</text>
+<text x="135" y="142" font-size="13" text-anchor="middle">each LED be right now?"</text>
+<text x="135" y="166" font-size="12" text-anchor="middle" fill="#555" font-family="monospace">pattern.applyTo(buffer)</text>
+<path d="M252 125 L340 125" stroke="#444" stroke-width="3" marker-end="url(#a)"/>
+<rect x="345" y="70" width="260" height="110" rx="10" fill="#dbeafe" stroke="#3b6fb6"/>
+<text x="475" y="100" font-size="16" font-weight="bold" text-anchor="middle">2. AddressableLEDBuffer</text>
+<text x="475" y="124" font-size="13" text-anchor="middle">a list of colors in memory,</text>
+<text x="475" y="142" font-size="13" text-anchor="middle">one slot per LED</text>
+<g><rect x="382" y="152" width="12" height="12" fill="#e33" stroke="#333"/><rect x="398" y="152" width="12" height="12" fill="#e33" stroke="#333"/><rect x="414" y="152" width="12" height="12" fill="#e33" stroke="#333"/><rect x="430" y="152" width="12" height="12" fill="#33e" stroke="#333"/><rect x="446" y="152" width="12" height="12" fill="#33e" stroke="#333"/><rect x="462" y="152" width="12" height="12" fill="#33e" stroke="#333"/><rect x="478" y="152" width="12" height="12" fill="#2b2" stroke="#333"/><rect x="494" y="152" width="12" height="12" fill="#2b2" stroke="#333"/><rect x="510" y="152" width="12" height="12" fill="#2b2" stroke="#333"/><rect x="526" y="152" width="12" height="12" fill="#fc0" stroke="#333"/><rect x="542" y="152" width="12" height="12" fill="#fc0" stroke="#333"/><rect x="558" y="152" width="12" height="12" fill="#fc0" stroke="#333"/></g>
+<path d="M607 125 L695 125" stroke="#444" stroke-width="3" marker-end="url(#a)"/>
+<rect x="700" y="70" width="240" height="110" rx="10" fill="#dcfce7" stroke="#2a7a3b"/>
+<text x="820" y="100" font-size="16" font-weight="bold" text-anchor="middle">3. AddressableLED</text>
+<text x="820" y="124" font-size="13" text-anchor="middle">sends the buffer down</text>
+<text x="820" y="142" font-size="13" text-anchor="middle">the wire to the real strip</text>
+<text x="820" y="166" font-size="12" text-anchor="middle" fill="#555" font-family="monospace">led.setData(buffer)</text>
+<text x="20" y="220" font-size="14" fill="#222">Changing the buffer does NOTHING you can see until step 3 runs. Our subsystem's periodic() does step 3 every loop.</text>
+</svg>

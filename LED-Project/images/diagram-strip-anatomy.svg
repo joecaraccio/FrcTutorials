@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" font-family="Segoe UI, Arial, sans-serif">
+<rect width="960" height="320" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" font-weight="bold" fill="#222">How an addressable LED strip is wired and numbered</text>
+<rect x="20" y="70" width="170" height="120" rx="10" fill="#dfe6ee" stroke="#556"/>
+<text x="105" y="100" font-size="16" text-anchor="middle" font-weight="bold">roboRIO</text>
+<text x="105" y="122" font-size="13" text-anchor="middle">PWM port 9</text>
+<text x="105" y="140" font-size="12" text-anchor="middle" fill="#555">(signal pin only)</text>
+<circle cx="190" cy="129" r="6" fill="#2a7"/>
+<path d="M196 129 L238 129" stroke="#2a7" stroke-width="4" marker-end="url(#a)"/>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a7"/></marker></defs>
+<text x="220" y="112" font-size="12" text-anchor="middle" fill="#2a7">data</text>
+<rect x="240" y="108" width="690" height="42" rx="6" fill="none" stroke="#999" stroke-dasharray="4 3"/>
+<rect x="250" y="118" width="22" height="22" rx="4" fill="#2b2" stroke="#333"/><text x="261" y="165" font-size="13" text-anchor="middle">0</text><rect x="284" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><text x="295" y="165" font-size="13" text-anchor="middle">1</text><rect x="318" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><text x="329" y="165" font-size="13" text-anchor="middle">2</text><rect x="352" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="386" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="420" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="454" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="488" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="522" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="556" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><text x="567" y="165" font-size="13" text-anchor="middle">9</text><rect x="590" y="118" width="22" height="22" rx="4" fill="#fff" stroke="#333"/><text x="601" y="165" font-size="13" text-anchor="middle">10</text><rect x="624" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><text x="635" y="165" font-size="13" text-anchor="middle">11</text><rect x="658" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="692" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="726" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="760" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="794" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="828" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="862" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><rect x="896" y="118" width="22" height="22" rx="4" fill="#e33" stroke="#333"/><text x="907" y="165" font-size="13" text-anchor="middle">…59</text>
+<path d="M250 200 L900 200" stroke="#888" stroke-width="2" marker-end="url(#b)"/>
+<defs><marker id="b" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888"/></marker></defs>
+<text x="575" y="220" font-size="13" text-anchor="middle" fill="#555">data flows this way: LED 0 is the one closest to the roboRIO</text>
+<text x="20" y="262" font-size="14" fill="#222">• Index = position number. The FIRST LED is <tspan font-weight="bold">0</tspan>, the LAST LED is <tspan font-weight="bold">length − 1</tspan> (59 for a 60-LED strip).</text>
+<text x="20" y="284" font-size="14" fill="#222">• Green = index 0, white = index 10. Every LED can be a different color.</text>
+<text x="20" y="306" font-size="14" fill="#222">• Power the strip from a 5V supply sized for your strip, NOT from the PWM pin. Connect grounds together.</text>
+</svg>
