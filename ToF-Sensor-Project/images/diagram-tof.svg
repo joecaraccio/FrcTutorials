@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" font-family="Segoe UI, Arial, sans-serif">
+<rect width="960" height="290" fill="#fff"/>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+<marker id="b" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<text x="20" y="32" font-size="20" font-weight="bold" fill="#222">How a Time of Flight sensor measures distance</text>
+<rect x="30" y="80" width="140" height="90" rx="10" fill="#222" />
+<text x="100" y="112" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">ToF sensor</text>
+<text x="100" y="134" font-size="12" fill="#ddd" text-anchor="middle">laser + light detector</text>
+<circle cx="170" cy="110" r="7" fill="#c0392b"/><circle cx="170" cy="142" r="7" fill="#2980b9"/>
+<path d="M180 110 L690 110" stroke="#c0392b" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#a)"/>
+<text x="430" y="100" font-size="13" text-anchor="middle" fill="#c0392b">1. invisible infrared light goes out</text>
+<path d="M690 142 L182 142" stroke="#2980b9" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#a)"/>
+<text x="430" y="164" font-size="13" text-anchor="middle" fill="#2980b9">2. it bounces off the object and comes back</text>
+<rect x="700" y="60" width="60" height="130" rx="6" fill="#f39c12" stroke="#a66"/>
+<text x="730" y="210" font-size="13" text-anchor="middle">game piece</text>
+<path d="M175 235 L695 235" stroke="#555" stroke-width="2" marker-end="url(#b)"/>
+<path d="M695 235 L177 235" stroke="#555" stroke-width="2" marker-end="url(#b)"/>
+<text x="435" y="228" font-size="13" text-anchor="middle" fill="#333">distance (the sensor reports it in millimeters)</text>
+<text x="20" y="272" font-size="14" fill="#222">3. distance = speed of light × time ÷ 2  (÷ 2 because the light went there AND back). The sensor does this math for you!</text>
+</svg>

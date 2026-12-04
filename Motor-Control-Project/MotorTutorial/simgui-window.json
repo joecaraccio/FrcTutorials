@@ -1,0 +1,55 @@
+{
+  "Docking": {
+    "Data": []
+  },
+  "MainWindow": {
+    "GLOBAL": {
+      "font": "Proggy Dotted",
+      "fps": "120",
+      "height": "720",
+      "maximized": "0",
+      "style": "0",
+      "userScale": "2",
+      "width": "1280",
+      "xpos": "-1",
+      "ypos": "-1"
+    }
+  },
+  "Window": {
+    "###Robot State": {
+      "Collapsed": "0",
+      "Pos": "5,20",
+      "Size": "110,115"
+    },
+    "###FMS": {
+      "Collapsed": "0",
+      "Pos": "5,140",
+      "Size": "283,140"
+    },
+    "###System Joysticks": {
+      "Collapsed": "0",
+      "Pos": "5,285",
+      "Size": "192,218"
+    },
+    "###Joysticks": {
+      "Collapsed": "1",
+      "Pos": "5,508",
+      "Size": "285,207"
+    },
+    "###Addressable LEDs": {
+      "Collapsed": "0",
+      "Pos": "295,20",
+      "Size": "720,190"
+    },
+    "###NetworkTables": {
+      "Collapsed": "0",
+      "Pos": "295,215",
+      "Size": "600,500"
+    },
+    "###Other Devices": {
+      "Collapsed": "0",
+      "Pos": "900,215",
+      "Size": "375,500"
+    }
+  }
+}

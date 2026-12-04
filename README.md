@@ -21,6 +21,11 @@ Step-by-step guides for **brand-new FRC students** learning to program a robot i
 |---|---|---|---|
 | 0 | [Getting Started](Getting-Started/README.md) | Install WPILib, create/build/simulate a project, Java basics | Start here |
 | 1 | [LED Project](LED-Project/README.md) | An LED subsystem: colors, animations, a state machine, and live match info (alliance color, endgame warning) | Beginner |
+| 2 | [Time of Flight Sensor Project](ToF-Sensor-Project/README.md) | CAN basics, a Playing With Fusion distance sensor, and LEDs that react to distance | Beginner |
+| 3 | [Motor Control Project](Motor-Control-Project/README.md) | A Falcon 500 over CAN: buttons, a joystick, position control (10 rotations), and PID tuning | Beginner |
+
+**Do them in order.** Each tutorial starts from the finished code of the one before it, so by the end
+you have one robot project with LEDs, a sensor and a motor working together.
 
 ### LED Project chapters
 
@@ -33,6 +38,25 @@ Step-by-step guides for **brand-new FRC students** learning to program a robot i
 
 ![LEDs in the WPILib simulator](LED-Project/images/ch3-rainbow-full.png)
 
+### Time of Flight Sensor Project chapters
+
+1. [CAN and the Time of Flight sensor](ToF-Sensor-Project/01-CAN-and-ToF-Basics.md): the CAN bus, wiring, CAN IDs, how the sensor measures distance
+2. [Reading the sensor](ToF-Sensor-Project/02-Reading-the-Sensor.md): vendor libraries, a sensor subsystem, seeing the value in the simulator
+3. [Simple control: a proximity light](ToF-Sensor-Project/03-Proximity-Light.md): distance thresholds → LED colors
+4. [A real game piece sensor](ToF-Sensor-Project/04-Game-Piece-Sensor.md): Triggers, debouncing, a distance gauge, unit tests
+5. [Troubleshooting, cheat sheet & next steps](ToF-Sensor-Project/05-Cheat-Sheet-and-Next-Steps.md)
+
+### Motor Control Project chapters
+
+1. [Motors, the Falcon 500 & safety](Motor-Control-Project/01-Motor-Basics.md): duty cycle, encoders, brake/coast, open vs. closed loop, Phoenix Tuner X
+2. [Spin it with buttons](Motor-Control-Project/02-Spin-With-Buttons.md): Phoenix 6, a motor subsystem, configuration, simulation
+3. [Drive it with a joystick](Motor-Control-Project/03-Joystick-Control.md): axes, deadband, scaling
+4. [Position control: go 10 rotations](Motor-Control-Project/04-Position-Control.md): `PositionVoltage`, the error, "at target"
+5. [PID tuning](Motor-Control-Project/05-PID-Tuning.md): kP, kI, kD, live tuning, reading graphs
+6. [Troubleshooting, cheat sheet & next steps](Motor-Control-Project/06-Cheat-Sheet-and-Next-Steps.md)
+
+![PID tuning: kP = 5, kD = 0.15 reaches 10 rotations quickly with no overshoot](Motor-Control-Project/images/pid-kp-5-kd-0.15.png)
+
 ## Repository layout
 
 ```text
@@ -44,6 +68,8 @@ FrcTutorials/
 │   ├── 01-...06-*.md            <- chapters
 │   ├── images/                  <- screenshots and diagrams
 │   └── LedTutorial/             <- the complete WPILib project
+├── ToF-Sensor-Project/          <- Tutorial 2 (same layout; project in ToFTutorial/)
+├── Motor-Control-Project/       <- Tutorial 3 (same layout; project in MotorTutorial/)
 └── tools/
     └── sync_getting_started.py  <- copies Getting-Started into every tutorial README
 ```

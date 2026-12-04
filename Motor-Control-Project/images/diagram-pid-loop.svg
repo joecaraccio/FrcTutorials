@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" font-family="Segoe UI, Arial, sans-serif">
+<rect width="960" height="330" fill="#fff"/>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="20" y="32" font-size="20" font-weight="bold" fill="#222">Position control: a loop that runs 1000 times a second inside the Talon FX</text>
+<rect x="20" y="85" width="130" height="70" rx="10" fill="#dfe6ee" stroke="#334"/>
+<text x="85" y="114" font-size="15" font-weight="bold" text-anchor="middle">Target</text>
+<text x="85" y="136" font-size="13" text-anchor="middle">10 rotations</text>
+<circle cx="215" cy="120" r="22" fill="#fff" stroke="#334" stroke-width="1.5"/>
+<text x="215" y="126" font-size="18" text-anchor="middle">−</text>
+<path d="M150 120 L191 120" stroke="#333" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M237 120 L320 120" stroke="#333" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="278" y="110" font-size="13" text-anchor="middle" fill="#c0392b" font-weight="bold">error</text>
+<rect x="322" y="70" width="210" height="100" rx="10" fill="#fdf6e3" stroke="#334"/>
+<text x="427" y="98" font-size="15" font-weight="bold" text-anchor="middle">PID controller</text>
+<text x="427" y="120" font-size="13" text-anchor="middle">kP × error</text>
+<text x="427" y="138" font-size="13" text-anchor="middle">+ kI × (error added up)</text>
+<text x="427" y="156" font-size="13" text-anchor="middle">+ kD × (how fast error changes)</text>
+<path d="M532 120 L620 120" stroke="#333" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="576" y="110" font-size="13" text-anchor="middle">volts</text>
+<rect x="622" y="85" width="150" height="70" rx="10" fill="#e8f5e9" stroke="#334"/>
+<text x="697" y="114" font-size="15" font-weight="bold" text-anchor="middle">Motor</text>
+<text x="697" y="136" font-size="13" text-anchor="middle">spins</text>
+<path d="M772 120 L840 120 L840 230 L700 230" stroke="#333" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="540" y="200" width="158" height="60" rx="10" fill="#f3e8fd" stroke="#334"/>
+<text x="619" y="226" font-size="15" font-weight="bold" text-anchor="middle">Encoder</text>
+<text x="619" y="246" font-size="13" text-anchor="middle">measures position</text>
+<path d="M540 230 L215 230 L215 144" stroke="#333" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="380" y="222" font-size="13" text-anchor="middle">actual position (e.g. 7.5 rotations)</text>
+<text x="20" y="290" font-size="14" fill="#222">error = target − position = 10 − 7.5 = 2.5 rotations. With kP = 5: 5 × 2.5 = 12.5 V, so full power. Closer = less power.</text>
+<text x="20" y="312" font-size="14" fill="#222">At the target the error is 0, so the P part gives 0 V and the motor stops. If it goes too far, the error is negative and it pushes back.</text>
+</svg>
